@@ -2,6 +2,14 @@
 
 Every publish of the Guzo Call Center desktop app, newest first.
 
+## 0.1.7 build 124 - 2026-12-28 09:22 UTC
+
+`0.1.7-build.124.g6901d64` - Windows, Linux - [files](https://github.com/serdo-com/callcenter-releases/releases/tag/v0.1.7-build.124.g6901d64)
+
+- feat: show network dips on recordings, call history and line log
+- feat: enhance audio playback handling with buffering state and improved download functionality
+- feat: add report generation features with CSV and HTML export
+
 ## 0.1.7 build 123 - 2026-11-16 11:58 UTC
 
 `0.1.7-build.123.g6fda264` - Windows, Linux - [files](https://github.com/serdo-com/callcenter-releases/releases/tag/v0.1.7-build.123.g6fda264)
