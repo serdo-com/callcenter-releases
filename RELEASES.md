@@ -2,6 +2,15 @@
 
 Every publish of the Guzo Call Center desktop app, newest first.
 
+## 0.1.8 build 127 - 2026-12-30 08:10 UTC
+
+`0.1.8-build.127.ga31b4c7` - Windows, Linux - [files](https://github.com/serdo-com/callcenter-releases/releases/tag/v0.1.8-build.127.ga31b4c7)
+
+- bump: v0.1.8
+- bump: Build number
+- feat: show abandoned calls by agent, paginate report tables and export all rows
+- bump: Build number
+
 ## 0.1.7 build 124 - 2026-12-28 09:22 UTC
 
 `0.1.7-build.124.g6901d64` - Windows, Linux - [files](https://github.com/serdo-com/callcenter-releases/releases/tag/v0.1.7-build.124.g6901d64)
