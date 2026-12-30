@@ -2,6 +2,12 @@
 
 Every publish of the Guzo Call Center desktop app, newest first.
 
+## 0.1.9 build 130 - 2026-12-30 10:58 UTC
+
+`0.1.9-build.130.ge3c4e97` - Windows, Linux - [files](https://github.com/serdo-com/callcenter-releases/releases/tag/v0.1.9-build.130.ge3c4e97)
+
+- feat: update build number to 129, enhance VoiceLevelMeter performance, and introduce CallClock for better call timing management
+
 ## 0.1.8 build 129 - 2026-12-30 10:03 UTC
 
 `0.1.8-build.129.ga31b4c7` - Windows, Linux - [files](https://github.com/serdo-com/callcenter-releases/releases/tag/v0.1.8-build.129.ga31b4c7)
