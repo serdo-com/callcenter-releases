@@ -2,6 +2,12 @@
 
 Every publish of the Guzo Call Center desktop app, newest first.
 
+## 0.1.8 build 129 - 2026-12-30 10:03 UTC
+
+`0.1.8-build.129.ga31b4c7` - Windows, Linux - [files](https://github.com/serdo-com/callcenter-releases/releases/tag/v0.1.8-build.129.ga31b4c7)
+
+- Rebuild of the same commit.
+
 ## 0.1.8 build 127 - 2026-12-30 08:10 UTC
 
 `0.1.8-build.127.ga31b4c7` - Windows, Linux - [files](https://github.com/serdo-com/callcenter-releases/releases/tag/v0.1.8-build.127.ga31b4c7)
